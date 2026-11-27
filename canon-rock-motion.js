@@ -6,7 +6,7 @@
 (function () {
   "use strict";
 
-  const AUDIO_SRC = "./assets/audio/Laura_Lace_-_Canon_Rock_(mp3.pm).mp3";
+  const AUDIO_SRC = "./assets/images/Laura_Lace_-_Canon_Rock_(mp3.pm).mp3";
 
   // 1. Suntikkan gaya khusus motion graphic & pemutar musik
   const style = document.createElement("style");
