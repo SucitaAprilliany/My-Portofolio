@@ -1,7 +1,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&display=swap");
 
-- {
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -334,14 +334,10 @@ header .navbar ul li a:hover {
 /* hero media queries starts*/
 @media (max-width: 450px) {
   .home .btn {
-    position: relative;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    margin: 2rem auto 0;
+    margin: 4rem 0;
   }
   .socials {
-    margin-top: 2.5rem;
+    margin-top: 12rem;
   }
   .home .image img {
     margin-top: 1rem;
@@ -1277,18 +1273,6 @@ form .button-area {
     padding-bottom: 7rem;    
     min-height: auto;        
     height: auto;
-  }
-
-  .home .btn {
-    position: relative;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    margin: 2rem auto 0;
-  }
-
-  .socials {
-    margin-top: 2.5rem;
   }
 
   .home .image img {
